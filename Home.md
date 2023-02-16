@@ -29,7 +29,9 @@ if (a < b && b > 5) {
 **Functions**
 
 Functions in JavaScript are declared using the "function" keyword, followed by the name of the function and a set of parentheses. 
+
 For example:
+
 ```javascript
 function myFunction() {
   // code will do something
@@ -40,6 +42,19 @@ function myFunction() {
 Javascript is an object-oriented programming language, so objects are fundamental to the language.
 
 **Semantics**
+
+**Variables and scope**
+
+JavaScript has two types of scope: global scope and local scope. Variables declared in the global scope can be accessed from anywhere in the code, while variables declared in a local scope can only be accessed within that scope. In addition, JavaScript has function-level scope, which means that variables declared within a function are only accessible within that function.
+
+**Prototypes and inheritance**
+
+JavaScript uses a prototype-based inheritance model, where objects can inherit properties and methods from other objects.
+
+
+
+
+
 
 
 
