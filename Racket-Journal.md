@@ -6,3 +6,7 @@ In this journal, I will explore the syntax and semantics of Racket, discussing s
 
 Syntax
 Racket's syntax is based on S-expression notation, which uses parentheses to enclose expressions. For example, the following is a simple expression that adds two numbers together:
+
+```Racket
+(+ 1 2)
+```
