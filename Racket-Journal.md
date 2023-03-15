@@ -10,3 +10,14 @@ Racket's syntax is based on S-expression notation, which uses parentheses to enc
 ```Racket
 (+ 1 2)
 ```
+
+The + operator is a function that takes two arguments, 1 and 2, and returns their sum. Note that the function name comes first, followed by the arguments.
+
+Racket also supports more complex expressions, such as conditional statements and loops. For example, the following expression checks if a number is even:
+
+```Racket
+(define (even? x)
+  (if (= (modulo x 2) 0)
+      #t
+      #f))
+```
