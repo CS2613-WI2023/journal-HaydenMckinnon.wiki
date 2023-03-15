@@ -46,3 +46,36 @@ In contrast to languages like Java or C++, Racket's focus on functional programm
 
 Conclusion
 Racket is a powerful programming language that is well-suited for functional programming and for creating DSLs. Its syntax and semantics are based on the Lisp family of languages, but it also introduces several new features and libraries. By understanding the syntax and semantics of Racket, programmers can unlock its full potential and use it to solve a wide variety of programming challenges.
+
+
+
+**Data Structures**
+
+Racket provides several built-in data structures, including lists, vectors, hash tables, and sets. Each data structure has its own set of methods and functions for manipulating its contents.
+
+Lists
+Lists are one of the most fundamental data structures in Racket. A list is an ordered collection of elements, which can be of any data type. Racket provides a wide range of functions for working with lists, including functions for adding and removing elements, sorting and searching, and manipulating sublists.
+
+For example, here is a code snippet that demonstrates some of the basic list operations in Racket:
+
+```Racket
+(define my-list '(1 2 3 4 5))
+
+(length my-list) ; Returns 5
+(first my-list) ; Returns 1
+(rest my-list) ; Returns (2 3 4 5)
+(append my-list '(6 7 8)) ; Returns (1 2 3 4 5 6 7 8)
+(reverse my-list) ; Returns (5 4 3 2 1)
+```
+
+Vectors
+Vectors are similar to lists in that they are an ordered collection of elements, but they provide constant-time access to any element, whereas accessing an element in a list requires traversing the list.
+
+Here is an example of creating and accessing elements of a vector in Racket:
+
+```Racket
+(define my-vector (vector 1 2 3 4 5))
+
+(vector-ref my-vector 2) ; Returns 3
+(vector-set! my-vector 2 99) ; Changes the value at index 2 to 99
+```
