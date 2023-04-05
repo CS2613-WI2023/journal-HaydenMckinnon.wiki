@@ -13,8 +13,8 @@ Matlab also provides tools for creating custom libraries and toolboxes that can 
 # Supported Paradigms
 Matlab supports several programming paradigms including procedural, functional, and object-oriented programming. Matlab's object-oriented programming (OOP) features allow users to create classes, objects, and methods. The OOP paradigm enables users to write modular and reusable code.
 
-# 
-Under the Hood
+# Under the Hood
+
 Matlab is both a scripting and programming language. It is an interpreted language, which means that code is executed line-by-line, without the need for compilation. However, Matlab provides a JIT (Just-In-Time) compiler that can speed up execution time by analyzing and optimizing the code.
 
 Matlab manages memory automatically through a process called garbage collection. This means that the user does not need to explicitly manage memory allocation and deallocation. Matlab provides functions for memory profiling and optimization.
