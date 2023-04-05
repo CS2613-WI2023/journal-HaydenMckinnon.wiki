@@ -1,4 +1,4 @@
-**Syntax and Semantics of Racket**
+# **Syntax and Semantics of Racket**
 
 Racket is a general-purpose programming language in the Lisp family. It was created as a descendant of the Scheme programming language, and it shares many of Scheme's syntax and semantics.
 
